@@ -4,7 +4,7 @@
 
 This project has been archived and is no longer actively maintained.
 
-The **ESMF SDK JS Aspect Model Loader** is still available as a separate open-source project and can be found here:
+The **ESMF JS SDK** is still available as a separate open-source project and can be found here:
 
 [https://github.com/eclipse-esmf/esmf-sdk-js-aspect-model-loader](https://github.com/eclipse-esmf/esmf-sdk-js-aspect-model-loader)
 
