@@ -1,5 +1,15 @@
 # ESMF SKD JS :: Angular Schematics 👷
 
+## Project Status: Archived
+
+This project has been archived and is no longer actively maintained.
+
+The **ESMF JS SDK** is still available as a separate open-source project and can be found here:
+
+[https://github.com/eclipse-esmf/esmf-sdk-js-aspect-model-loader](https://github.com/eclipse-esmf/esmf-sdk-js-aspect-model-loader)
+
+Please refer to the Aspect Model Loader repository for further information and continued availability of the library.
+
 ## Table of Contents
 
 - [Introduction](#introduction)
